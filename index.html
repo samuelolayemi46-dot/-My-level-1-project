@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Oraimo Clone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet"> -->
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+<div class="top-bar text-end px-5">
+    <marquee behavior="none" direction="left"> FOR COD ORDERS EXCEEDING 100,000 NGN, PLEASE CONFIRM BEFORE DISPATCH. </marquee>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark main-navbar fixed-top">
+    <div class="container-fluid px-5">
+
+        <!-- Logo -->
+        <a class="navbar-brand brand-logo" href="#"><img src="https://cdn-static.oraimo.com/img/logo.png" alt=""></a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+            <!-- CENTER MENU -->
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link nav-animate" href="#">Daily Deals 🔥</a>
+                </li>
+
+                <!-- PRODUCTS MEGA MENU -->
+                <li class="nav-item dropdown position-static">
+                    <a class="nav-link nav-animate dropdown-toggle active-link" href="#">
+                        Products
+                    </a>
+
+                    <div class="dropdown-menu mega-menu border-0 shadow">
+                        <div class="container-fluid px-5 py-5">
+                            <div class="row">
+
+                                <div class="col-lg-2">
+                                    <h6 class="mega-title">Power</h6>
+                                    <ul class="mega-list">
+                                        <li>Power Banks</li>
+                                        <li>Wall Chargers</li>
+                                        <li>Car Chargers</li>
+                                        <li>Cables</li>
+                                    </ul>
+                                </div>
+
+                                <div class="col-lg-2">
+                                    <h6 class="mega-title">Audio</h6>
+                                    <ul class="mega-list">
+                                        <li>Wireless Earbuds</li>
+                                        <li>Headphones</li>
+                                        <li>Speakers</li>
+                                    </ul>
+                                </div>
+
+                                <div class="col-lg-2">
+                                    <h6 class="mega-title">Smart & Office</h6>
+                                    <ul class="mega-list">
+                                        <li>Smart Watches</li>
+                                        <li>Mouse & Keyboard</li>
+                                        <li>Backpacks</li>
+                                    </ul>
+                                </div>
+
+                                <div class="col-lg-2">
+                                    <h6 class="mega-title">Personal Care</h6>
+                                    <ul class="mega-list">
+                                        <li>Grooming</li>
+                                        <li>Hair Dryers</li>
+                                    </ul>
+                                </div>
+
+                                <div class="col-lg-2">
+                                    <h6 class="mega-title">Home Appliances</h6>
+                                    <ul class="mega-list">
+                                        <li>Blenders</li>
+                                        <li>Kettles</li>
+                                        <li>Fans</li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link nav-animate" href="#">Hot & New</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link nav-animate" href="#">Support</a>
+                </li>
+
+            </ul>
+
+            <!-- RIGHT ICONS -->
+            <div class="d-flex align-items-center gap-4 nav-icons">
+                <i class="bi bi-search"></i>
+                <i class="bi bi-cart3 position-relative"></i>
+                <i class="bi bi-person"></i>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- </nav> -->
+    <div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+        <img src="https://cdn-img.oraimo.com/2025/11/28/oraimo-appliances-1128-1.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+        <img src="https://cdn-img.oraimo.com/2024/03/20/oraimo-award-p.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+        <img src="https://cdn-img.oraimo.com/2025/11/28/oraimo-smart-1128-1.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+        <img src="https://cdn-img.oraimo.com/2024/07/19/O-CLUB-1920-820.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+        <img src="https://cdn-img.oraimo.com/2025/11/28/oraimo-audio-1128-1.jpg" class="d-block w-100" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    <div class="under-example">
+        <p> <img src="images/WhatsApp Image 2026-02-23 at 10.07.34 (1).jpeg" alt="">Free Shipping over ₦30,000 in Lagos</p>
+        <p> <img src="images/WhatsApp Image 2026-02-23 at 10.07.34 (2).jpeg" alt="">Cash on Delivery</p>
+        <p> <img src="images/WhatsApp Image 2026-02-23 at 10.07.34.jpeg" alt="">Hassle-Free Warranty</p>
+
+    </div>
+    <center><h2>Brand Gallery</h2></center>
+    <section class="brand-film-section">
+    <div class="container-video">
+        <div id="brandCarousel" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            
+            <div class="carousel-item active">
+            <div class="video-card mx-auto col-lg-8">
+
+                <div class="video-wrapper">
+                <!-- <iframe 
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                    title="Oraimo Brand Film"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe> -->
+                <iframe src="https://www.youtube.com/embed/44D58uZ-LJo?list=TLGGXlVIB-VGXVgyMjAyMjAyNg" title="Smart Never Looked Better | oraimo Watch Nova AM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>" frameborder="0"></iframe>
+                </div>
+
+                <div class="video-caption">
+                A New Era of Power & Possibilities | oraimo Brand Film
+                </div>
+
+            </div>
+            </div>
+            <div class="carousel-item">
+            <div class="video-card mx-auto col-lg-8">
+
+                <div class="video-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/embed/Ro5GHiE9m-o?list=TLGGX_loEu84Ex4yMjAyMjAyNg" title="Built To Last | oraimo PowerJet" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+                </div>
+
+                <div class="video-caption">
+                Experience Smart Power Solutions
+                </div>
+
+            </div>
+            </div>
+
+            
+            <div class="carousel-item">
+            <div class="video-card mx-auto col-lg-8">
+
+                <div class="video-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/embed/nxNVK9THhYM?list=TLGGipN9x3b-c9EyMjAyMjAyNg" title="A New Era of Power &amp; Possibilities | oraimo Brand Film" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+                </div>
+
+                <div class="video-caption">
+                Designed for Everyday Life
+                </div>
+
+            </div>
+            </div>
+            <div class="carousel-item">
+            <div class="video-card mx-auto col-lg-8">
+
+                <div class="video-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/embed/Ro5GHiE9m-o?list=TLGGX_loEu84Ex4yMjAyMjAyNg" title="Built To Last | oraimo PowerJet" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+                </div>
+
+                <div class="video-caption">
+                Experience Smart Power Solutions
+                </div>
+
+            </div>
+            </div>
+            <div class="carousel-item">
+            <div class="video-card mx-auto col-lg-8">
+
+                <div class="video-wrapper">
+                <iframe 
+                src="https://www.youtube.com/embed/Ro5GHiE9m-o?list=TLGGX_loEu84Ex4yMjAyMjAyNg" title="Built To Last | oraimo PowerJet" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+                </div>
+
+                <div class="video-caption">
+                Experience Smart Power Solutions
+                </div>
+
+            </div>
+            </div>
+            <div class="carousel-item">
+            <div class="video-card mx-auto col-lg-8">
+
+                <div class="video-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/embed/Ro5GHiE9m-o?list=TLGGX_loEu84Ex4yMjAyMjAyNg" title="Built To Last | oraimo PowerJet" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+                </div>
+
+                <div class="video-caption">
+                Experience Smart Power Solutions
+                </div>
+
+            </div>
+            </div>
+
+        </div>
+
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#brandCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#brandCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+        </div>
+    </div>
+    </section>
+
+
+    <center><img src="https://cdn-img.oraimo.com/2025/11/27/OH-915N-1360-500.jpg" alt="" class="after-youtube"></center>
+    <!-- <div class="grid-container">
+        <div> -->
+    <!-- <div class="grid"><img src="images/imgi_31_power.jpg" alt=""></div>
+    <div class="grid"><img src="images/imgi_32_smart-office.jpg" alt=""></div>
+    <div class="grid"><img src="images/imgi_33_personalcare.jpg" alt=""></div>
+    </div> -->
+    <!-- <div> -->
+    <!-- <div class="grid"><img src="images/imgi_34_homeappliance.jpg" alt=""></div>
+    <div class="grid"><img src="images/oraimoch.webp" alt=""></div>
+    <div class="grid"><img src="images/oraimobaby.webp" alt=""></div>
+    </div>
+    </div> -->
+    <section class="categories">
+        <div class="container">
+
+            <div class="card">
+                <img src="images/imgi_31_power.jpg" alt="Power">
+                <div class="overlay"></div>
+                <h2>Power</h2>
+            </div>
+
+            <div class="card">
+                <img src="images/imgi_32_smart-office.jpg" alt="Smart & Office">
+                <div class="overlay"></div>
+                <h2>Smart & Office</h2>
+            </div>
+
+            <div class="card">
+                <img src="images/imgi_33_personalcare.jpg" alt="Personal Care">
+                <div class="overlay"></div>
+                <h2>Personal Care</h2>
+            </div>
+
+            <div class="card">
+                <img src="images/imgi_34_homeappliance.jpg" alt="Home Appliances">
+                <div class="overlay"></div>
+                <h2>Home Appliances</h2>
+            </div>
+
+            <div class="card">
+                <img src="images/oraimoch.webp" alt="Oraimo Home">
+                <div class="overlay light"></div>
+                <h2>Oraimo Home</h2>
+            </div>
+
+            <div class="card">
+                <img src="images/oraimobaby.webp" alt="">
+                <div class="overlay light"></div>
+                <h2>Oraimo Baby</h2>
+            </div>
+
+        </div>
+    </section>
+    <center><h2>Best Seller</h2></center>
+    <section class="product-wrapper">
+        <div class="container-fluid">
+
+            <div class="slider">
+                <div class="slider-track">
+
+                
+                    <div class="product-card new">
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/GH/product/2025/01/09/watch-5-lite-osw-804.png">
+                        <div class="rating">4.8 <i class="bi bi-star-fill"></i> (5958)</div>
+                        <h6>PowerBox 300 Lit 30000mAh</h6>
+                        <p><i class="bi bi-lightning-charge"></i> 15W Type-C IN & OUT</p>
+                        <p><i class="bi bi-lightbulb"></i> LED Torch</p>
+                        <div class="price">₦29,300 <span>₦32,300</span></div>
+                    </div>
+
+                
+                    <div class="product-card new">
+                        <span class="badge-tag">New Arrival</span>
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/MA/product/2025/06/18/Vacuum-Thermos-Cup-OH-VIT201N.png">
+                        <div class="rating">4.6 <i class="bi bi-star-fill"></i> (202)</div>
+                        <h6>OpenSnap Clip-On</h6>
+                        <p><i class="bi bi-earbuds"></i> Comfortable Fit</p>
+                        <p><i class="bi bi-music-note"></i> Bass Boost</p>
+                        <div class="btn-group">
+                            <button class="btn btn-outline-dark btn-sm">Learn More</button>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+
+                
+                    <div class="product-card new">
+                        <span class="badge-tag">New Arrival</span>
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/KE/product/2025/08/14/OTW-324-1080-b.png">
+                        <div class="rating">4.8 <i class="bi bi-star-fill"></i> (139)</div>
+                        <h6>Watch Nova 2 AMOLED</h6>
+                        <p><i class="bi bi-cpu"></i> AI Watch Faces</p>
+                        <p><i class="bi bi-shield"></i> Panda Glass</p>
+                        <div class="price">₦50,000 <span>₦55,000</span></div>
+                    </div>
+                    <div class="product-card new">
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/GH/product/2025/05/09/wireless-earphones-spacebuds-neo-plus-otw-323p-black.png">
+                        <div class="rating">4.8 <i class="bi bi-star-fill"></i> (318)</div>
+                        <h6>ThermoGo 750ml</h6>
+                        <p><i class="bi bi-cup"></i> 750ml Capacity</p>
+                        <p><i class="bi bi-droplet"></i> Vacuum Insulated</p>
+                        <div class="price">₦22,900 <span>₦25,440</span></div>
+                    </div>
+
+                    <div class="product-card new">
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/BD/product/2025/08/07/OPN-373-BLACK.png" alt="">
+                        <div class="rating">4.8 <i class="bi bi-star-fill"></i> (5958)</div>
+                        <h6>PowerBox 300 Lit 30000mAh</h6>
+                        <p><i class="bi bi-lightning-charge"></i> 15W Type-C IN & OUT</p>
+                        <p><i class="bi bi-lightbulb"></i> LED Torch</p>
+                        <div class="price">₦29,300 <span>₦32,300</span></div>
+                    </div>
+                    <div class="product-card new">
+                        <span class="badge-tag">New Arrival</span>
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/KE/product/2025/08/14/OTW-324-1080-b.png">
+                        <div class="rating">4.8 <i class="bi bi-star-fill"></i> (139)</div>
+                        <h6>Watch Nova 2 AMOLED</h6>
+                        <p><i class="bi bi-cpu"></i> AI Watch Faces</p>
+                        <p><i class="bi bi-shield"></i> Panda Glass</p>
+                        <div class="price">₦50,000 <span>₦55,000</span></div>
+                    </div>
+                    <div class="product-card new">
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/NG/product/2024/10/16/1080.png">
+                        <div class="rating">4.8 <i class="bi bi-star-fill"></i> (5958)</div>
+                        <h6>PowerBox 300 Lit 30000mAh</h6>
+                        <p><i class="bi bi-lightning-charge"></i> 15W Type-C IN & OUT</p>
+                    <p><i class="bi bi-lightbulb"></i> LED Torch</p>
+                    <div class="price">₦50,000 <span>₦55,000</span></div>
+                    </div>
+                    <div class="product-card new">
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/KE/product/2025/08/08/A-to-C.png" alt="">
+                        <div class="rating">4.8 <i class="bi bi-star-fill"></i> (5958)</div>
+                        <h6>PowerBox 300 Lit 30000mAh</h6>
+                        <p><i class="bi bi-lightning-charge"></i> 15W Type-C IN & OUT</p>
+                        <p><i class="bi bi-lightbulb"></i> LED Torch</p>
+                        <div class="price">₦29,300 <span>₦32,300</span></div>
+                    </div>
+                    <div class="product-card new">
+                        <span class="badge-tag">New Arrival</span>
+                        <img src="https://cdn-img.oraimo.com/fit-in/360x360/MA/product/2025/06/18/Vacuum-Thermos-Cup-OH-VIT201N.png">
+                        <div class="rating">4.6 <i class="bi bi-star-fill"></i> (202)</div>
+                        <h6>OpenSnap Clip-On</h6>
+                        <p><i class="bi bi-earbuds"></i> Comfortable Fit</p>
+                        <p><i class="bi bi-music-note"></i> Bass Boost</p>
+                        <div class="btn-group">
+                            <button class="btn btn-outline-dark btn-sm">Learn More</button>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <img src="https://cdn-img.oraimo.com/2023/12/14/new-arrival-l.jpg" alt="" width="100%">
+    <!-- <center><h2>New Arrivals</h2></center> -->
+    <section class="full-section">
+
+    <h2 class="section-title">New Arrivals</h2>
+
+    <div class="container-fluid">
+
+    <div class="row">
+
+    <div class="col-lg-3 col-md-6 mb-4">
+    <div class="shop-card">
+    <span class="new-badge">New Arrival</span>
+    <img src="https://cdn-img.oraimo.com/fit-in/360x360/EG/product/2026/01/29/OPB-1102-GRAPHITEBLACK.png" class="shop-img">
+    <div class="rating">4.5 <i class="bi bi-star-fill"></i> <small>(5)</small></div>
+    <div class="shop-title">PowerFlow 10000mAh Fast Charging Power Bank</div>
+    <ul class="shop-features">
+    <li><i class="bi bi-dot"></i> 46 Hours Extra Use</li>
+    <li><i class="bi bi-dot"></i> Fast 15W Charging</li>
+    </ul>
+    <div class="shop-price">₦18,900 <span class="old">₦22,000</span></div>
+    </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 mb-4">
+    <div class="shop-card">
+        <span class="new-badge">New Arrival</span>
+        <img src="https://cdn-img.oraimo.com/fit-in/360x360/BD/product/2025/12/22/OBS-680-BLACK.png" class="shop-img"><div class="rating">4.3 <i class="bi bi-star-fill"></i> <small>(3)</small></div><div class="shop-title">SpaceBox Portable Speaker 25W</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Deep Bass</li><li><i class="bi bi-dot"></i> FM Radio</li></ul><div class="shop-price">₦51,900 <span class="old">₦58,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/MA/product/2026/01/19/OHCC-001.png" class="shop-img"><div class="rating">5.0 <i class="bi bi-star-fill"></i> <small>(7)</small></div><div class="shop-title">FlexClean Multi Cleaning Tool</div><ul class="shop-features"><li><i class="bi bi-dot"></i> 4-in-1 Tool</li><li><i class="bi bi-dot"></i> Durable Material</li></ul><div class="shop-price">₦26,900 <span class="old">₦30,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/CM/product/2026/01/16/OHKS-001.png" class="shop-img"><div class="rating">4.7 <i class="bi bi-star-fill"></i> <small>(6)</small></div><div class="shop-title">HomeServe Kitchen Knife Set</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Smooth Edge</li><li><i class="bi bi-dot"></i> Ergonomic Grip</li></ul><div class="shop-price">₦26,900 <span class="old">₦29,900</span></div></div></div>
+
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/ID/product/2026/01/16/OHKM-001-CREAMWHITE-MAINIMAGE.png" class="shop-img"><div class="rating">4.3 <i class="bi bi-star-fill"></i> <small>(3)</small></div><div class="shop-title">SpaceBox Portable Speaker 25W</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Deep Bass</li><li><i class="bi bi-dot"></i> FM Radio</li></ul><div class="shop-price">₦51,900 <span class="old">₦58,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/EG/product/2026/01/29/OHKK-001.png" class="shop-img"><div class="rating">5.0 <i class="bi bi-star-fill"></i> <small>(7)</small></div><div class="shop-title">FlexClean Multi Cleaning Tool</div><ul class="shop-features"><li><i class="bi bi-dot"></i> 4-in-1 Tool</li><li><i class="bi bi-dot"></i> Durable Material</li></ul><div class="shop-price">₦26,900 <span class="old">₦30,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/SA/product/2026/01/08/OHKC-001-CREAMWHITE.png" class="shop-img"><div class="rating">4.7 <i class="bi bi-star-fill"></i> <small>(6)</small></div><div class="shop-title">HomeServe Kitchen Knife Set</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Smooth Edge</li><li><i class="bi bi-dot"></i> Ergonomic Grip</li></ul><div class="shop-price">₦26,900 <span class="old">₦29,900</span></div></div></div>
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/SA/product/2026/01/16/OHKB-001.png" class="shop-img"><div class="rating">4.7 <i class="bi bi-star-fill"></i> <small>(6)</small></div><div class="shop-title">HomeServe Kitchen Knife Set</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Smooth Edge</li><li><i class="bi bi-dot"></i> Ergonomic Grip</li></ul><div class="shop-price">₦26,900 <span class="old">₦29,900</span></div></div></div>
+
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/SA/product/2025/12/24/OHPW-005.png" class="shop-img"><div class="rating">4.3 <i class="bi bi-star-fill"></i> <small>(3)</small></div><div class="shop-title">SpaceBox Portable Speaker 25W</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Deep Bass</li><li><i class="bi bi-dot"></i> FM Radio</li></ul><div class="shop-price">₦51,900 <span class="old">₦58,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/CI/product/2025/12/24/OHPW-003.png" class="shop-img"><div class="rating">5.0 <i class="bi bi-star-fill"></i> <small>(7)</small></div><div class="shop-title">FlexClean Multi Cleaning Tool</div><ul class="shop-features"><li><i class="bi bi-dot"></i> 4-in-1 Tool</li><li><i class="bi bi-dot"></i> Durable Material</li></ul><div class="shop-price">₦26,900 <span class="old">₦30,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/ID/product/2025/12/24/OHPW_0002.png" class="shop-img"><div class="rating">4.7 <i class="bi bi-star-fill"></i> <small>(6)</small></div><div class="shop-title">HomeServe Kitchen Knife Set</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Smooth Edge</li><li><i class="bi bi-dot"></i> Ergonomic Grip</li></ul><div class="shop-price">₦26,900 <span class="old">₦29,900</span></div></div></div>
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/ID/product/2025/12/24/OHPW-001.png" class="shop-img"><div class="rating">4.7 <i class="bi bi-star-fill"></i> <small>(6)</small></div><div class="shop-title">HomeServe Kitchen Knife Set</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Smooth Edge</li><li><i class="bi bi-dot"></i> Ergonomic Grip</li></ul><div class="shop-price">₦26,900 <span class="old">₦29,900</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/BD/product/2025/11/28/OTR-580P.png" class="shop-img"><div class="rating">4.3 <i class="bi bi-star-fill"></i> <small>(3)</small></div><div class="shop-title">SpaceBox Portable Speaker 25W</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Deep Bass</li><li><i class="bi bi-dot"></i> FM Radio</li></ul><div class="shop-price">₦51,900 <span class="old">₦58,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/NG/product/2025/11/21/OCC-9691D.png" class="shop-img"><div class="rating">5.0 <i class="bi bi-star-fill"></i> <small>(7)</small></div><div class="shop-title">FlexClean Multi Cleaning Tool</div><ul class="shop-features"><li><i class="bi bi-dot"></i> 4-in-1 Tool</li><li><i class="bi bi-dot"></i> Durable Material</li></ul><div class="shop-price">₦26,900 <span class="old">₦30,000</span></div></div></div>
+
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/GH/product/2025/10/21/oraimo-450mah-hari-clipper-mastercut-pro-ocl-580p-image.png" class="shop-img"><div class="rating">4.7 <i class="bi bi-star-fill"></i> <small>(6)</small></div><div class="shop-title">HomeServe Kitchen Knife Set</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Smooth Edge</li><li><i class="bi bi-dot"></i> Ergonomic Grip</li></ul><div class="shop-price">₦26,900 <span class="old">₦29,900</span></div></div></div>
+    <div class="col-lg-3 col-md-6 mb-4"><div class="shop-card"><span class="new-badge">New Arrival</span><img src="https://cdn-img.oraimo.com/fit-in/360x360/GH/product/2025/11/14/OHFS-001.png" class="shop-img"><div class="rating">4.7 <i class="bi bi-star-fill"></i> <small>(6)</small></div><div class="shop-title">HomeServe Kitchen Knife Set</div><ul class="shop-features"><li><i class="bi bi-dot"></i> Smooth Edge</li><li><i class="bi bi-dot"></i> Ergonomic Grip</li></ul><div class="shop-price">₦26,900 <span class="old">₦29,900</span></div></div></div>
+
+    <img src="https://cdn-img.oraimo.com/2024/04/28/20240428-145636.jpg" alt="">
+
+
+
+    </div>
+    </div>
+    </section>
+
+    <center><h2>WHY BUY FROM oraimo</h2></center>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oraimo 8 Section Layout</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <section class="oraimo-section">
+
+        <div class="grid1">
+
+            <!-- 1. 1 YEAR -->
+            <div class="card small">
+                <div class="image-box">
+                    <!-- PUT IMAGE 1 HERE -->
+                    <img src="images/img1.png" alt="">
+                </div>
+                <div class="text-box">
+                    <h1>1</h1>
+                    <p>YEAR WARRANTY</p>
+                </div>
+            </div>
+
+            <!-- 2. BIG GREEN -->
+            <div class="card big">
+                <div class="image-box">
+                    <!-- PUT IMAGE 2 HERE -->
+                    <img src="images/img2.png" alt="">
+                </div>
+                <div class="text-box">
+                    <span>AFRICA'S</span>
+                    <h1>NO.1</h1>
+                    <p>EARBUDS & SMARTWATCH BRAND</p>
+                </div>
+            </div>
+
+            <!-- 3. EXTRA POINTS -->
+            <div class="card small">
+                <div class="image-box">
+                    <!-- PUT IMAGE 3 HERE -->
+                    <img src="https://cdn-img.oraimo.com/AO/2024/12/05/icon-point-d.png" alt="" width="500px">
+                </div>
+                <div class="text-box">
+                    <p>POINTS, EXTRA POINTS FOR MEMBERS</p>
+                </div>
+            </div>
+
+            <!-- 4. CUSTOMER SERVICE -->
+            <div class="card1">
+                <div class="image-box">
+                    <!-- PUT IMAGE 4 HERE -->
+                <center><img src="https://cdn-img.oraimo.com/AO/2024/12/05/icon-cs-women-d-7.png" alt="" width="400px"></center>
+                </div>
+                <div class="text-box">
+                    <h4>ACCESSIBLE CUSTOMER SERVICE</h4>
+                </div>
+            </div>
+
+        <!-- 5. AUTHENTICITY -->
+        <div class="card1">
+            <div class="image-box">
+                <!-- PUT IMAGE 5 HERE -->
+                <img src="https://cdn-img.oraimo.com/AO/2024/12/05/icon-authenticity-d.svg" alt="" width="400px">
+            </div>
+            <div class="text-box">
+                <h4>AUTHENTICITY & BEST PRICE</h4>
+            </div>
+        </div>
+
+        <!-- 6. O-CLUB -->
+        <div class="card1">
+            <div class="image-box">
+                <!-- PUT IMAGE 6 HERE -->
+                <img src="https://cdn-img.oraimo.com/AO/2024/12/06/icon-o-club-ng-d.svg" alt="" width="400px">
+            </div>
+            <div class="text-box">
+                <h4>ESHOP COMMUNITY EVENTS</h4>
+            </div>
+        </div>
+
+        <!-- 7. AFTER SALES -->
+        <div class="card1">
+            <div class="image-box">
+                <!-- PUT IMAGE 7 HERE -->
+                <img src="https://cdn-img.oraimo.com/AO/2024/12/05/icon-free-d-7.svg" alt="">
+            </div>
+            <div class="text-box">
+                <h4>AFTER-SALES OUTLETS</h4>
+            </div>
+        </div>
+
+        <!-- 8. FREE DELIVERY -->
+        <div class="card center">
+            <div class="image-box">
+                <!-- PUT IMAGE 8 HERE -->
+                <img src="https://cdn-img.oraimo.com/AO/2024/12/05/icon-carlcare-service-d-7.svg" alt="">
+            </div>
+            <div class="text-box">
+                <h2 class="green">FREE</h2>
+                <p>DOOR TO DOOR DELIVERY</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section class="oraimo-club py-5">
+
+    <div class="container2">
+
+        <!-- Header -->
+        <h2 class="club-title">@oraimoclub</h2>
+
+        <button class="btn follow-btn mb-4">Follow us</button>
+
+        <h3>
+            Are you an explorer at heart, always seeking new experiences? 
+            Join us at oraimo as we embark on exciting journeys together. 
+            Share your incredible moments with oraimo by posting your photos on Instagram 
+            using the hashtag #oraimoclub and tagging @oraimoclub. 
+            By doing so, you stand a chance to receive a special gift from us. 
+            Let's Keep Exploring and creating memories with oraimo 
+            #oraimo #ExploreWithoraimo
+        </h3>
+
+        <!-- Slider -->
+        <div id="oraimoSlider" class="carousel slide mt-5" data-bs-ride="carousel" data-bs-interval="2500">
+
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row g-4">
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2025/01/16/Post-8-oraimo.jpg" class="img-fluid club-img" alt="">
+                        </div>
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2024/09/04/OHI-201A-.jpg" class="img-fluid club-img" alt="">
+                        </div>
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2024/08/15/OTW-630-680-1.jpg" class="img-fluid club-img" alt="">
+                        </div>
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2024/09/04/OH-K500.jpg" class="img-fluid club-img" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 (Duplicate for smooth sliding effect) -->
+                <div class="carousel-item">
+                    <div class="row g-4">
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2024/08/15/Post-5-oraimo.jpg" class="img-fluid club-img" alt="">
+                        </div>
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2024/08/15/Post-8-oraimo.jpg" class="img-fluid club-img" alt="">
+                        </div>
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2024/10/31/Layer%2073.png" class="img-fluid club-img" alt="">
+                        </div>
+                        <div class="col-md-3">
+                            <img src="https://cdn-img.oraimo.com/2024/09/04/OH-B2N-1080.jpg" class="img-fluid club-img" alt="">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<footer class="footer-section">
+
+    <!-- Newsletter -->
+    <div class="container-fluid newsletter-area text-center">
+        <h2 class="newsletter-title">Subscribe now and earn 500 points!</h2>
+        <p class="newsletter-subtitle">Get the Latest oraimo News and Giveaways</p>
+
+        <div class="newsletter-box mx-auto">
+            <input type="email" placeholder="Enter your email address">
+            <button><i class="bi bi-bell"></i></button>
+        </div>
+
+        <div class="agree-area">
+            <input type="checkbox">
+            <span>
+                I have read and agree to the oraimo Store
+                <a href="#">Terms of use</a> and
+                <a href="#">Privacy Policy</a>
+            </span>
+        </div>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="container-fluid footer-content">
+        <div class="row justify-content-center">
+
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h4>Customer Service</h4>
+                <p>
+                    Service Hours:<br>
+                    Monday-Friday (Excluding public holidays)<br>
+                    9AM to 1PM<br>
+                    2PM to 5:30PM<br>
+                    Saturday 10AM to 12:30PM
+                </p>
+                <p>
+                    Phone:<br>
+                    070000442999
+                </p>
+                <p>
+                    Email:<br>
+                    care.ng@oraimo.com<br>
+                    deliveryissue.ng@oraimo.com
+                </p>
+            </div>
+
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h4>About oraimo</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Where to Buy</a></li>
+                    <li><a href="#">O-CLUB</a></li>
+                    <li><a href="#">Explorer Point Program</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h4>Terms</h4>
+                <ul>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Return & Refund Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 footer-column">
+                <h4>Get Help</h4>
+                <ul>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Visit Carlcare</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Online Shopping Guide</a></li>
+                    <li><a href="#">Product Authentication</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
